@@ -1,0 +1,572 @@
+class_id,category,category_description,block,block_description,chapter,chapter_description
+0,A04,Other bacterial intestinal infections,A00-A09,Intestinal infectious diseases (A00-A09),1,Certain infectious and parasitic diseases (A00-B99)
+1,A08,Viral and other specified intestinal infections,A00-A09,Intestinal infectious diseases (A00-A09),1,Certain infectious and parasitic diseases (A00-B99)
+2,A09,"Infectious gastroenteritis and colitis, unspecified",A00-A09,Intestinal infectious diseases (A00-A09),1,Certain infectious and parasitic diseases (A00-B99)
+3,A41,Other sepsis,A30-A49,Other bacterial diseases (A30-A49),1,Certain infectious and parasitic diseases (A00-B99)
+4,A60,Anogenital herpesviral [herpes simplex] infections,A50-A64,Infections with a predominantly sexual mode of transmission (A50-A64),1,Certain infectious and parasitic diseases (A00-B99)
+5,A64,Unspecified sexually transmitted disease,A50-A64,Infections with a predominantly sexual mode of transmission (A50-A64),1,Certain infectious and parasitic diseases (A00-B99)
+6,A69,Other spirochetal infections,A65-A69,Other spirochetal diseases (A65-A69),1,Certain infectious and parasitic diseases (A00-B99)
+7,A87,Viral meningitis,A80-A89,Viral and prion infections of the central nervous system (A80-A89),1,Certain infectious and parasitic diseases (A00-B99)
+8,B00,Herpesviral [herpes simplex] infections,B00-B09,Viral infections characterized by skin and mucous membrane lesions (B00-B09),1,Certain infectious and parasitic diseases (A00-B99)
+9,B02,Zoster [herpes zoster],B00-B09,Viral infections characterized by skin and mucous membrane lesions (B00-B09),1,Certain infectious and parasitic diseases (A00-B99)
+10,B07,Viral warts,B00-B09,Viral infections characterized by skin and mucous membrane lesions (B00-B09),1,Certain infectious and parasitic diseases (A00-B99)
+11,B08,"Other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified",B00-B09,Viral infections characterized by skin and mucous membrane lesions (B00-B09),1,Certain infectious and parasitic diseases (A00-B99)
+12,B17,Other acute viral hepatitis,B15-B19,Viral hepatitis (B15-B19),1,Certain infectious and parasitic diseases (A00-B99)
+13,B27,Infectious mononucleosis,B25-B34,Other viral diseases (B25-B34),1,Certain infectious and parasitic diseases (A00-B99)
+14,B30,Viral conjunctivitis,B25-B34,Other viral diseases (B25-B34),1,Certain infectious and parasitic diseases (A00-B99)
+15,B34,Viral infection of unspecified site,B25-B34,Other viral diseases (B25-B34),1,Certain infectious and parasitic diseases (A00-B99)
+16,B35,Dermatophytosis,B35-B49,Mycoses (B35-B49),1,Certain infectious and parasitic diseases (A00-B99)
+17,B37,Candidiasis,B35-B49,Mycoses (B35-B49),1,Certain infectious and parasitic diseases (A00-B99)
+18,B60,"Other protozoal diseases, not elsewhere classified",B50-B64,Protozoal diseases (B50-B64),1,Certain infectious and parasitic diseases (A00-B99)
+19,B86,Scabies,B85-B89,"Pediculosis, acariasis and other infestations (B85-B89)",1,Certain infectious and parasitic diseases (A00-B99)
+20,C34,Malignant neoplasm of bronchus and lung,C30-C39,Malignant neoplasms of respiratory and intrathoracic organs (C30-C39),2,Neoplasms (C00-D49)
+21,C50,Malignant neoplasm of breast,C50,Malignant neoplasms of breast (C50),2,Neoplasms (C00-D49)
+22,C78,Secondary malignant neoplasm of respiratory and digestive organs,C76-C80,"Malignant neoplasms of ill-defined, other secondary and unspecified sites (C76-C80)",2,Neoplasms (C00-D49)
+23,C79,Secondary malignant neoplasm of other and unspecified sites,C76-C80,"Malignant neoplasms of ill-defined, other secondary and unspecified sites (C76-C80)",2,Neoplasms (C00-D49)
+24,C85,Other specified and unspecified types of non-Hodgkin lymphoma,C81-C96,"Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)",2,Neoplasms (C00-D49)
+25,C91,Lymphoid leukemia,C81-C96,"Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)",2,Neoplasms (C00-D49)
+26,C92,Myeloid leukemia,C81-C96,"Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)",2,Neoplasms (C00-D49)
+27,C95,Leukemia of unspecified cell type,C81-C96,"Malignant neoplasms of lymphoid, hematopoietic and related tissue (C81-C96)",2,Neoplasms (C00-D49)
+28,D25,Leiomyoma of uterus,D10-D36,"Benign neoplasms, except benign neuroendocrine tumors (D10-D36)",2,Neoplasms (C00-D49)
+29,D47,"Other neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue",D37-D48,"Neoplasms of uncertain behavior, polycythemia vera and myelodysplastic syndromes (D37-D48)",2,Neoplasms (C00-D49)
+30,D49,Neoplasms of unspecified behavior,D49,Neoplasms of unspecified behavior (D49),2,Neoplasms (C00-D49)
+31,D50,Iron deficiency anemia,D50-D53,Nutritional anemias (D50-D53),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+32,D57,Sickle-cell disorders,D55-D59,Hemolytic anemias (D55-D59),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+33,D61,Other aplastic anemias and other bone marrow failure syndromes,D60-D64,Aplastic and other anemias and other bone marrow failure syndromes (D60-D64),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+34,D62,Acute posthemorrhagic anemia,D60-D64,Aplastic and other anemias and other bone marrow failure syndromes (D60-D64),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+35,D64,Other anemias,D60-D64,Aplastic and other anemias and other bone marrow failure syndromes (D60-D64),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+36,D69,Purpura and other hemorrhagic conditions,D65-D69,"Coagulation defects, purpura and other hemorrhagic conditions (D65-D69)",3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+37,D70,Neutropenia,D70-D77,Other disorders of blood and blood-forming organs (D70-D77),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+38,D72,Other disorders of white blood cells,D70-D77,Other disorders of blood and blood-forming organs (D70-D77),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+39,D73,Diseases of spleen,D70-D77,Other disorders of blood and blood-forming organs (D70-D77),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+40,D84,Other immunodeficiencies,D80-D89,Certain disorders involving the immune mechanism (D80-D89),3,Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism (D50-D89)
+41,E03,Other hypothyroidism,E00-E07,Disorders of thyroid gland (E00-E07),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+42,E04,Other nontoxic goiter,E00-E07,Disorders of thyroid gland (E00-E07),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+43,E05,Thyrotoxicosis [hyperthyroidism],E00-E07,Disorders of thyroid gland (E00-E07),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+44,E07,Other disorders of thyroid,E00-E07,Disorders of thyroid gland (E00-E07),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+45,E10,Type 1 diabetes mellitus,E08-E13,Diabetes mellitus (E08-E13),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+46,E11,Type 2 diabetes mellitus,E08-E13,Diabetes mellitus (E08-E13),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+47,E13,Other specified diabetes mellitus,E08-E13,Diabetes mellitus (E08-E13),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+48,E16,Other disorders of pancreatic internal secretion,E15-E16,Other disorders of glucose regulation and pancreatic internal secretion (E15-E16),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+49,E27,Other disorders of adrenal gland,E20-E35,Disorders of other endocrine glands (E20-E35),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+50,E80,Disorders of porphyrin and bilirubin metabolism,E70-E88,Metabolic disorders (E70-E88),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+51,E83,Disorders of mineral metabolism,E70-E88,Metabolic disorders (E70-E88),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+52,E86,Volume depletion,E70-E88,Metabolic disorders (E70-E88),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+53,E87,"Other disorders of fluid, electrolyte and acid-base balance",E70-E88,Metabolic disorders (E70-E88),4,"Endocrine, nutritional and metabolic diseases (E00-E89)"
+54,F03,Unspecified dementia,F01-F09,Mental disorders due to known physiological conditions (F01-F09),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+55,F07,Personality and behavioral disorders due to known physiological condition,F01-F09,Mental disorders due to known physiological conditions (F01-F09),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+56,F10,Alcohol related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+57,F11,Opioid related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+58,F12,Cannabis related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+59,F13,"Sedative, hypnotic, or anxiolytic related disorders",F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+60,F14,Cocaine related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+61,F15,Other stimulant related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+62,F16,Hallucinogen related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+63,F19,Other psychoactive substance related disorders,F10-F19,Mental and behavioral disorders due to psychoactive substance use (F10-F19),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+64,F20,Schizophrenia,F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20-F29)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+65,F22,Delusional disorders,F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20-F29)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+66,F23,Brief psychotic disorder,F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20-F29)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+67,F25,Schizoaffective disorders,F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20-F29)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+68,F29,Unspecified psychosis not due to a substance or known physiological condition,F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders (F20-F29)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+69,F30,Manic episode,F30-F39,Mood [affective] disorders (F30-F39),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+70,F31,Bipolar disorder,F30-F39,Mood [affective] disorders (F30-F39),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+71,F32,"Major depressive disorder, single episode",F30-F39,Mood [affective] disorders (F30-F39),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+72,F33,"Major depressive disorder, recurrent",F30-F39,Mood [affective] disorders (F30-F39),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+73,F39,Unspecified mood [affective] disorder,F30-F39,Mood [affective] disorders (F30-F39),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+74,F41,Other anxiety disorders,F40-F48,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40-F48)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+75,F43,"Reaction to severe stress, and adjustment disorders",F40-F48,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40-F48)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+76,F44,Dissociative and conversion disorders,F40-F48,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders (F40-F48)",5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+77,F50,Eating disorders,F50-F59,Behavioral syndromes associated with physiological disturbances and physical factors (F50-F59),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+78,F60,Specific personality disorders,F60-F69,Disorders of adult personality and behavior (F60-F69),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+79,F91,Conduct disorders,F90-F98,Behavioral and emotional disorders with onset usually occurring in childhood and adolescence (F90-F98),5,"Mental, Behavioral and Neurodevelopmental disorders (F01-F99)"
+80,G03,Meningitis due to other and unspecified causes,G00-G09,Inflammatory diseases of the central nervous system (G00-G09),6,Diseases of the nervous system (G00-G99)
+81,G06,Intracranial and intraspinal abscess and granuloma,G00-G09,Inflammatory diseases of the central nervous system (G00-G09),6,Diseases of the nervous system (G00-G99)
+82,G08,Intracranial and intraspinal phlebitis and thrombophlebitis,G00-G09,Inflammatory diseases of the central nervous system (G00-G09),6,Diseases of the nervous system (G00-G99)
+83,G20,Parkinson's disease,G20-G26,Extrapyramidal and movement disorders (G20-G26),6,Diseases of the nervous system (G00-G99)
+84,G24,Dystonia,G20-G26,Extrapyramidal and movement disorders (G20-G26),6,Diseases of the nervous system (G00-G99)
+85,G25,Other extrapyramidal and movement disorders,G20-G26,Extrapyramidal and movement disorders (G20-G26),6,Diseases of the nervous system (G00-G99)
+86,G30,Alzheimer's disease,G30-G32,Other degenerative diseases of the nervous system (G30-G32),6,Diseases of the nervous system (G00-G99)
+87,G35,Multiple sclerosis,G35-G37,Demyelinating diseases of the central nervous system (G35-G37),6,Diseases of the nervous system (G00-G99)
+88,G40,Epilepsy and recurrent seizures,G40-G47,Episodic and paroxysmal disorders (G40-G47),6,Diseases of the nervous system (G00-G99)
+89,G43,Migraine,G40-G47,Episodic and paroxysmal disorders (G40-G47),6,Diseases of the nervous system (G00-G99)
+90,G44,Other headache syndromes,G40-G47,Episodic and paroxysmal disorders (G40-G47),6,Diseases of the nervous system (G00-G99)
+91,G45,Transient cerebral ischemic attacks and related syndromes,G40-G47,Episodic and paroxysmal disorders (G40-G47),6,Diseases of the nervous system (G00-G99)
+92,G47,Sleep disorders,G40-G47,Episodic and paroxysmal disorders (G40-G47),6,Diseases of the nervous system (G00-G99)
+93,G50,Disorders of trigeminal nerve,G50-G59,"Nerve, nerve root and plexus disorders (G50-G59)",6,Diseases of the nervous system (G00-G99)
+94,G51,Facial nerve disorders,G50-G59,"Nerve, nerve root and plexus disorders (G50-G59)",6,Diseases of the nervous system (G00-G99)
+95,G54,Nerve root and plexus disorders,G50-G59,"Nerve, nerve root and plexus disorders (G50-G59)",6,Diseases of the nervous system (G00-G99)
+96,G56,Mononeuropathies of upper limb,G50-G59,"Nerve, nerve root and plexus disorders (G50-G59)",6,Diseases of the nervous system (G00-G99)
+97,G57,Mononeuropathies of lower limb,G50-G59,"Nerve, nerve root and plexus disorders (G50-G59)",6,Diseases of the nervous system (G00-G99)
+98,G61,Inflammatory polyneuropathy,G60-G65,Polyneuropathies and other disorders of the peripheral nervous system (G60-G65),6,Diseases of the nervous system (G00-G99)
+99,G62,Other and unspecified polyneuropathies,G60-G65,Polyneuropathies and other disorders of the peripheral nervous system (G60-G65),6,Diseases of the nervous system (G00-G99)
+100,G70,Myasthenia gravis and other myoneural disorders,G70-G73,Diseases of myoneural junction and muscle (G70-G73),6,Diseases of the nervous system (G00-G99)
+101,G83,Other paralytic syndromes,G80-G83,Cerebral palsy and other paralytic syndromes (G80-G83),6,Diseases of the nervous system (G00-G99)
+102,G89,"Pain, not elsewhere classified",G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+103,G91,Hydrocephalus,G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+104,G93,Other disorders of brain,G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+105,G95,Other and unspecified diseases of spinal cord,G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+106,G96,Other disorders of central nervous system,G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+107,G97,"Intraoperative and postprocedural complications and disorders of nervous system, not elsewhere classified",G89-G99,Other disorders of the nervous system (G89-G99),6,Diseases of the nervous system (G00-G99)
+108,H00,Hordeolum and chalazion,H00-H05,"Disorders of eyelid, lacrimal system and orbit (H00-H05)",7,Diseases of the eye and adnexa (H00-H59)
+109,H01,Other inflammation of eyelid,H00-H05,"Disorders of eyelid, lacrimal system and orbit (H00-H05)",7,Diseases of the eye and adnexa (H00-H59)
+110,H02,Other disorders of eyelid,H00-H05,"Disorders of eyelid, lacrimal system and orbit (H00-H05)",7,Diseases of the eye and adnexa (H00-H59)
+111,H05,Disorders of orbit,H00-H05,"Disorders of eyelid, lacrimal system and orbit (H00-H05)",7,Diseases of the eye and adnexa (H00-H59)
+112,H10,Conjunctivitis,H10-H11,Disorders of conjunctiva (H10-H11),7,Diseases of the eye and adnexa (H00-H59)
+113,H11,Other disorders of conjunctiva,H10-H11,Disorders of conjunctiva (H10-H11),7,Diseases of the eye and adnexa (H00-H59)
+114,H15,Disorders of sclera,H15-H22,"Disorders of sclera, cornea, iris and ciliary body (H15-H22)",7,Diseases of the eye and adnexa (H00-H59)
+115,H16,Keratitis,H15-H22,"Disorders of sclera, cornea, iris and ciliary body (H15-H22)",7,Diseases of the eye and adnexa (H00-H59)
+116,H18,Other disorders of cornea,H15-H22,"Disorders of sclera, cornea, iris and ciliary body (H15-H22)",7,Diseases of the eye and adnexa (H00-H59)
+117,H20,Iridocyclitis,H15-H22,"Disorders of sclera, cornea, iris and ciliary body (H15-H22)",7,Diseases of the eye and adnexa (H00-H59)
+118,H33,Retinal detachments and breaks,H30-H36,Disorders of choroid and retina (H30-H36),7,Diseases of the eye and adnexa (H00-H59)
+119,H34,Retinal vascular occlusions,H30-H36,Disorders of choroid and retina (H30-H36),7,Diseases of the eye and adnexa (H00-H59)
+120,H40,Glaucoma,H40-H42,Glaucoma (H40-H42),7,Diseases of the eye and adnexa (H00-H59)
+121,H43,Disorders of vitreous body,H43-H44,Disorders of vitreous body and globe (H43-H44),7,Diseases of the eye and adnexa (H00-H59)
+122,H46,Optic neuritis,H46-H47,Disorders of optic nerve and visual pathways (H46-H47),7,Diseases of the eye and adnexa (H00-H59)
+123,H47,Other disorders of optic [2nd] nerve and visual pathways,H46-H47,Disorders of optic nerve and visual pathways (H46-H47),7,Diseases of the eye and adnexa (H00-H59)
+124,H49,Paralytic strabismus,H49-H52,"Disorders of ocular muscles, binocular movement, accommodation and refraction (H49-H52)",7,Diseases of the eye and adnexa (H00-H59)
+125,H53,Visual disturbances,H53-H54,Visual disturbances and blindness (H53-H54),7,Diseases of the eye and adnexa (H00-H59)
+126,H54,Blindness and low vision,H53-H54,Visual disturbances and blindness (H53-H54),7,Diseases of the eye and adnexa (H00-H59)
+127,H57,Other disorders of eye and adnexa,H55-H57,Other disorders of eye and adnexa (H55-H57),7,Diseases of the eye and adnexa (H00-H59)
+128,H60,Otitis externa,H60-H62,Diseases of external ear (H60-H62),8,Diseases of the ear and mastoid process (H60-H95)
+129,H61,Other disorders of external ear,H60-H62,Diseases of external ear (H60-H62),8,Diseases of the ear and mastoid process (H60-H95)
+130,H65,Nonsuppurative otitis media,H65-H75,Diseases of middle ear and mastoid (H65-H75),8,Diseases of the ear and mastoid process (H60-H95)
+131,H66,Suppurative and unspecified otitis media,H65-H75,Diseases of middle ear and mastoid (H65-H75),8,Diseases of the ear and mastoid process (H60-H95)
+132,H72,Perforation of tympanic membrane,H65-H75,Diseases of middle ear and mastoid (H65-H75),8,Diseases of the ear and mastoid process (H60-H95)
+133,H81,Disorders of vestibular function,H80-H83,Diseases of inner ear (H80-H83),8,Diseases of the ear and mastoid process (H60-H95)
+134,H91,Other and unspecified hearing loss,H90-H94,Other disorders of ear (H90-H94),8,Diseases of the ear and mastoid process (H60-H95)
+135,H92,Otalgia and effusion of ear,H90-H94,Other disorders of ear (H90-H94),8,Diseases of the ear and mastoid process (H60-H95)
+136,H93,"Other disorders of ear, not elsewhere classified",H90-H94,Other disorders of ear (H90-H94),8,Diseases of the ear and mastoid process (H60-H95)
+137,I10,Essential (primary) hypertension,I10-I16,Hypertensive diseases (I10-I16),9,Diseases of the circulatory system (I00-I99)
+138,I12,Hypertensive chronic kidney disease,I10-I16,Hypertensive diseases (I10-I16),9,Diseases of the circulatory system (I00-I99)
+139,I16,Hypertensive crisis,I10-I16,Hypertensive diseases (I10-I16),9,Diseases of the circulatory system (I00-I99)
+140,I20,Angina pectoris,I20-I25,Ischemic heart diseases (I20-I25),9,Diseases of the circulatory system (I00-I99)
+141,I21,Acute myocardial infarction,I20-I25,Ischemic heart diseases (I20-I25),9,Diseases of the circulatory system (I00-I99)
+142,I24,Other acute ischemic heart diseases,I20-I25,Ischemic heart diseases (I20-I25),9,Diseases of the circulatory system (I00-I99)
+143,I25,Chronic ischemic heart disease,I20-I25,Ischemic heart diseases (I20-I25),9,Diseases of the circulatory system (I00-I99)
+144,I26,Pulmonary embolism,I26-I28,Pulmonary heart disease and diseases of pulmonary circulation (I26-I28),9,Diseases of the circulatory system (I00-I99)
+145,I27,Other pulmonary heart diseases,I26-I28,Pulmonary heart disease and diseases of pulmonary circulation (I26-I28),9,Diseases of the circulatory system (I00-I99)
+146,I30,Acute pericarditis,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+147,I31,Other diseases of pericardium,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+148,I35,Nonrheumatic aortic valve disorders,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+149,I38,"Endocarditis, valve unspecified",I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+150,I42,Cardiomyopathy,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+151,I44,Atrioventricular and left bundle-branch block,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+152,I46,Cardiac arrest,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+153,I47,Paroxysmal tachycardia,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+154,I48,Atrial fibrillation and flutter,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+155,I49,Other cardiac arrhythmias,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+156,I50,Heart failure,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+157,I51,Complications and ill-defined descriptions of heart disease,I30-I52,Other forms of heart disease (I30-I52),9,Diseases of the circulatory system (I00-I99)
+158,I60,Nontraumatic subarachnoid hemorrhage,I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+159,I61,Nontraumatic intracerebral hemorrhage,I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+160,I62,Other and unspecified nontraumatic intracranial hemorrhage,I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+161,I63,Cerebral infarction,I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+162,I65,"Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction",I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+163,I67,Other cerebrovascular diseases,I60-I69,Cerebrovascular diseases (I60-I69),9,Diseases of the circulatory system (I00-I99)
+164,I70,Atherosclerosis,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+165,I71,Aortic aneurysm and dissection,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+166,I72,Other aneurysm,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+167,I73,Other peripheral vascular diseases,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+168,I74,Arterial embolism and thrombosis,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+169,I77,Other disorders of arteries and arterioles,I70-I79,"Diseases of arteries, arterioles and capillaries (I70-I79)",9,Diseases of the circulatory system (I00-I99)
+170,I80,Phlebitis and thrombophlebitis,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+171,I81,Portal vein thrombosis,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+172,I82,Other venous embolism and thrombosis,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+173,I83,Varicose veins of lower extremities,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+174,I86,Varicose veins of other sites,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+175,I87,Other disorders of veins,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+176,I88,Nonspecific lymphadenitis,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+177,I89,Other noninfective disorders of lymphatic vessels and lymph nodes,I80-I89,"Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified (I80-I89)",9,Diseases of the circulatory system (I00-I99)
+178,I95,Hypotension,I95-I99,Other and unspecified disorders of the circulatory system (I95-I99),9,Diseases of the circulatory system (I00-I99)
+179,I96,"Gangrene, not elsewhere classified",I95-I99,Other and unspecified disorders of the circulatory system (I95-I99),9,Diseases of the circulatory system (I00-I99)
+180,I97,"Intraoperative and postprocedural complications and disorders of circulatory system, not elsewhere classified",I95-I99,Other and unspecified disorders of the circulatory system (I95-I99),9,Diseases of the circulatory system (I00-I99)
+181,I99,Other and unspecified disorders of circulatory system,I95-I99,Other and unspecified disorders of the circulatory system (I95-I99),9,Diseases of the circulatory system (I00-I99)
+182,J01,Acute sinusitis,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+183,J02,Acute pharyngitis,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+184,J03,Acute tonsillitis,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+185,J04,Acute laryngitis and tracheitis,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+186,J05,Acute obstructive laryngitis [croup] and epiglottitis,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+187,J06,Acute upper respiratory infections of multiple and unspecified sites,J00-J06,Acute upper respiratory infections (J00-J06),10,Diseases of the respiratory system (J00-J99)
+188,J09,Influenza due to certain identified influenza viruses,J09-J18,Influenza and pneumonia (J09-J18),10,Diseases of the respiratory system (J00-J99)
+189,J10,Influenza due to other identified influenza virus,J09-J18,Influenza and pneumonia (J09-J18),10,Diseases of the respiratory system (J00-J99)
+190,J11,Influenza due to unidentified influenza virus,J09-J18,Influenza and pneumonia (J09-J18),10,Diseases of the respiratory system (J00-J99)
+191,J18,"Pneumonia, unspecified organism",J09-J18,Influenza and pneumonia (J09-J18),10,Diseases of the respiratory system (J00-J99)
+192,J20,Acute bronchitis,J20-J22,Other acute lower respiratory infections (J20-J22),10,Diseases of the respiratory system (J00-J99)
+193,J30,Vasomotor and allergic rhinitis,J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+194,J32,Chronic sinusitis,J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+195,J34,Other and unspecified disorders of nose and nasal sinuses,J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+196,J36,Peritonsillar abscess,J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+197,J38,"Diseases of vocal cords and larynx, not elsewhere classified",J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+198,J39,Other diseases of upper respiratory tract,J30-J39,Other diseases of upper respiratory tract (J30-J39),10,Diseases of the respiratory system (J00-J99)
+199,J40,"Bronchitis, not specified as acute or chronic",J40-J47,Chronic lower respiratory diseases (J40-J47),10,Diseases of the respiratory system (J00-J99)
+200,J44,Other chronic obstructive pulmonary disease,J40-J47,Chronic lower respiratory diseases (J40-J47),10,Diseases of the respiratory system (J00-J99)
+201,J45,Asthma,J40-J47,Chronic lower respiratory diseases (J40-J47),10,Diseases of the respiratory system (J00-J99)
+202,J69,Pneumonitis due to solids and liquids,J60-J70,Lung diseases due to external agents (J60-J70),10,Diseases of the respiratory system (J00-J99)
+203,J81,Pulmonary edema,J80-J84,Other respiratory diseases principally affecting the interstitium (J80-J84),10,Diseases of the respiratory system (J00-J99)
+204,J84,Other interstitial pulmonary diseases,J80-J84,Other respiratory diseases principally affecting the interstitium (J80-J84),10,Diseases of the respiratory system (J00-J99)
+205,J85,Abscess of lung and mediastinum,J85-J86,Suppurative and necrotic conditions of the lower respiratory tract (J85-J86),10,Diseases of the respiratory system (J00-J99)
+206,J86,Pyothorax,J85-J86,Suppurative and necrotic conditions of the lower respiratory tract (J85-J86),10,Diseases of the respiratory system (J00-J99)
+207,J90,"Pleural effusion, not elsewhere classified",J90-J94,Other diseases of the pleura (J90-J94),10,Diseases of the respiratory system (J00-J99)
+208,J93,Pneumothorax and air leak,J90-J94,Other diseases of the pleura (J90-J94),10,Diseases of the respiratory system (J00-J99)
+209,J94,Other pleural conditions,J90-J94,Other diseases of the pleura (J90-J94),10,Diseases of the respiratory system (J00-J99)
+210,J95,"Intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified",J95,"Intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified (J95)",10,Diseases of the respiratory system (J00-J99)
+211,J96,"Respiratory failure, not elsewhere classified",J96-J99,Other diseases of the respiratory system (J96-J99),10,Diseases of the respiratory system (J00-J99)
+212,J98,Other respiratory disorders,J96-J99,Other diseases of the respiratory system (J96-J99),10,Diseases of the respiratory system (J00-J99)
+213,K02,Dental caries,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+214,K04,Diseases of pulp and periapical tissues,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+215,K05,Gingivitis and periodontal diseases,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+216,K06,Other disorders of gingiva and edentulous alveolar ridge,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+217,K08,Other disorders of teeth and supporting structures,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+218,K11,Diseases of salivary glands,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+219,K12,Stomatitis and related lesions,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+220,K13,Other diseases of lip and oral mucosa,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+221,K14,Diseases of tongue,K00-K14,Diseases of oral cavity and salivary glands (K00-K14),11,Diseases of the digestive system (K00-K95)
+222,K20,Esophagitis,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+223,K21,Gastro-esophageal reflux disease,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+224,K22,Other diseases of esophagus,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+225,K25,Gastric ulcer,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+226,K26,Duodenal ulcer,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+227,K29,Gastritis and duodenitis,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+228,K31,Other diseases of stomach and duodenum,K20-K31,"Diseases of esophagus, stomach and duodenum (K20-K31)",11,Diseases of the digestive system (K00-K95)
+229,K35,Acute appendicitis,K35-K38,Diseases of appendix (K35-K38),11,Diseases of the digestive system (K00-K95)
+230,K37,Unspecified appendicitis,K35-K38,Diseases of appendix (K35-K38),11,Diseases of the digestive system (K00-K95)
+231,K40,Inguinal hernia,K40-K46,Hernia (K40-K46),11,Diseases of the digestive system (K00-K95)
+232,K42,Umbilical hernia,K40-K46,Hernia (K40-K46),11,Diseases of the digestive system (K00-K95)
+233,K43,Ventral hernia,K40-K46,Hernia (K40-K46),11,Diseases of the digestive system (K00-K95)
+234,K44,Diaphragmatic hernia,K40-K46,Hernia (K40-K46),11,Diseases of the digestive system (K00-K95)
+235,K50,Crohn's disease [regional enteritis],K50-K52,Noninfective enteritis and colitis (K50-K52),11,Diseases of the digestive system (K00-K95)
+236,K51,Ulcerative colitis,K50-K52,Noninfective enteritis and colitis (K50-K52),11,Diseases of the digestive system (K00-K95)
+237,K52,Other and unspecified noninfective gastroenteritis and colitis,K50-K52,Noninfective enteritis and colitis (K50-K52),11,Diseases of the digestive system (K00-K95)
+238,K55,Vascular disorders of intestine,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+239,K56,Paralytic ileus and intestinal obstruction without hernia,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+240,K57,Diverticular disease of intestine,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+241,K58,Irritable bowel syndrome,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+242,K59,Other functional intestinal disorders,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+243,K60,Fissure and fistula of anal and rectal regions,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+244,K61,Abscess of anal and rectal regions,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+245,K62,Other diseases of anus and rectum,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+246,K63,Other diseases of intestine,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+247,K64,Hemorrhoids and perianal venous thrombosis,K55-K64,Other diseases of intestines (K55-K64),11,Diseases of the digestive system (K00-K95)
+248,K65,Peritonitis,K65-K68,Diseases of peritoneum and retroperitoneum (K65-K68),11,Diseases of the digestive system (K00-K95)
+249,K66,Other disorders of peritoneum,K65-K68,Diseases of peritoneum and retroperitoneum (K65-K68),11,Diseases of the digestive system (K00-K95)
+250,K68,Disorders of retroperitoneum,K65-K68,Diseases of peritoneum and retroperitoneum (K65-K68),11,Diseases of the digestive system (K00-K95)
+251,K70,Alcoholic liver disease,K70-K77,Diseases of liver (K70-K77),11,Diseases of the digestive system (K00-K95)
+252,K72,"Hepatic failure, not elsewhere classified",K70-K77,Diseases of liver (K70-K77),11,Diseases of the digestive system (K00-K95)
+253,K74,Fibrosis and cirrhosis of liver,K70-K77,Diseases of liver (K70-K77),11,Diseases of the digestive system (K00-K95)
+254,K75,Other inflammatory liver diseases,K70-K77,Diseases of liver (K70-K77),11,Diseases of the digestive system (K00-K95)
+255,K76,Other diseases of liver,K70-K77,Diseases of liver (K70-K77),11,Diseases of the digestive system (K00-K95)
+256,K80,Cholelithiasis,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+257,K81,Cholecystitis,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+258,K82,Other diseases of gallbladder,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+259,K83,Other diseases of biliary tract,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+260,K85,Acute pancreatitis,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+261,K86,Other diseases of pancreas,K80-K87,"Disorders of gallbladder, biliary tract and pancreas (K80-K87)",11,Diseases of the digestive system (K00-K95)
+262,K91,"Intraoperative and postprocedural complications and disorders of digestive system, not elsewhere classified",K90-K95,Other diseases of the digestive system (K90-K95),11,Diseases of the digestive system (K00-K95)
+263,K92,Other diseases of digestive system,K90-K95,Other diseases of the digestive system (K90-K95),11,Diseases of the digestive system (K00-K95)
+264,K94,Complications of artificial openings of the digestive system,K90-K95,Other diseases of the digestive system (K90-K95),11,Diseases of the digestive system (K00-K95)
+265,L01,Impetigo,L00-L08,Infections of the skin and subcutaneous tissue (L00-L08),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+266,L02,"Cutaneous abscess, furuncle and carbuncle",L00-L08,Infections of the skin and subcutaneous tissue (L00-L08),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+267,L03,Cellulitis and acute lymphangitis,L00-L08,Infections of the skin and subcutaneous tissue (L00-L08),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+268,L05,Pilonidal cyst and sinus,L00-L08,Infections of the skin and subcutaneous tissue (L00-L08),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+269,L08,Other local infections of skin and subcutaneous tissue,L00-L08,Infections of the skin and subcutaneous tissue (L00-L08),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+270,L20,Atopic dermatitis,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+271,L23,Allergic contact dermatitis,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+272,L25,Unspecified contact dermatitis,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+273,L27,Dermatitis due to substances taken internally,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+274,L29,Pruritus,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+275,L30,Other and unspecified dermatitis,L20-L30,Dermatitis and eczema (L20-L30),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+276,L40,Psoriasis,L40-L45,Papulosquamous disorders (L40-L45),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+277,L50,Urticaria,L49-L54,Urticaria and erythema (L49-L54),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+278,L53,Other erythematous conditions,L49-L54,Urticaria and erythema (L49-L54),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+279,L60,Nail disorders,L60-L75,Disorders of skin appendages (L60-L75),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+280,L72,Follicular cysts of skin and subcutaneous tissue,L60-L75,Disorders of skin appendages (L60-L75),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+281,L73,Other follicular disorders,L60-L75,Disorders of skin appendages (L60-L75),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+282,L76,Intraoperative and postprocedural complications of skin and subcutaneous tissue,L76,Intraoperative and postprocedural complications of skin and subcutaneous tissue (L76),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+283,L84,Corns and callosities,L80-L99,Other disorders of the skin and subcutaneous tissue (L80-L99),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+284,L89,Pressure ulcer,L80-L99,Other disorders of the skin and subcutaneous tissue (L80-L99),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+285,L97,"Non-pressure chronic ulcer of lower limb, not elsewhere classified",L80-L99,Other disorders of the skin and subcutaneous tissue (L80-L99),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+286,L98,"Other disorders of skin and subcutaneous tissue, not elsewhere classified",L80-L99,Other disorders of the skin and subcutaneous tissue (L80-L99),12,Diseases of the skin and subcutaneous tissue (L00-L99)
+287,M00,Pyogenic arthritis,M00-M02,Infectious arthropathies (M00-M02),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+288,M06,Other rheumatoid arthritis,M05-M14,Inflammatory polyarthropathies (M05-M14),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+289,M10,Gout,M05-M14,Inflammatory polyarthropathies (M05-M14),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+290,M11,Other crystal arthropathies,M05-M14,Inflammatory polyarthropathies (M05-M14),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+291,M13,Other arthritis,M05-M14,Inflammatory polyarthropathies (M05-M14),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+292,M16,Osteoarthritis of hip,M15-M19,Osteoarthritis (M15-M19),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+293,M17,Osteoarthritis of knee,M15-M19,Osteoarthritis (M15-M19),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+294,M19,Other and unspecified osteoarthritis,M15-M19,Osteoarthritis (M15-M19),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+295,M20,Acquired deformities of fingers and toes,M20-M25,Other joint disorders (M20-M25),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+296,M21,Other acquired deformities of limbs,M20-M25,Other joint disorders (M20-M25),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+297,M24,Other specific joint derangements,M20-M25,Other joint disorders (M20-M25),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+298,M25,"Other joint disorder, not elsewhere classified",M20-M25,Other joint disorders (M20-M25),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+299,M26,Dentofacial anomalies [including malocclusion],M26-M27,Dentofacial anomalies [including malocclusion] and other disorders of jaw (M26-M27),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+300,M27,Other diseases of jaws,M26-M27,Dentofacial anomalies [including malocclusion] and other disorders of jaw (M26-M27),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+301,M31,Other necrotizing vasculopathies,M30-M36,Systemic connective tissue disorders (M30-M36),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+302,M32,Systemic lupus erythematosus (SLE),M30-M36,Systemic connective tissue disorders (M30-M36),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+303,M43,Other deforming dorsopathies,M40-M43,Deforming dorsopathies (M40-M43),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+304,M46,Other inflammatory spondylopathies,M45-M49,Spondylopathies (M45-M49),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+305,M48,Other spondylopathies,M45-M49,Spondylopathies (M45-M49),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+306,M50,Cervical disc disorders,M50-M54,Other dorsopathies (M50-M54),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+307,M51,"Thoracic, thoracolumbar, and lumbosacral intervertebral disc disorders",M50-M54,Other dorsopathies (M50-M54),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+308,M53,"Other and unspecified dorsopathies, not elsewhere classified",M50-M54,Other dorsopathies (M50-M54),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+309,M54,Dorsalgia,M50-M54,Other dorsopathies (M50-M54),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+310,M60,Myositis,M60-M63,Disorders of muscles (M60-M63),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+311,M62,Other disorders of muscle,M60-M63,Disorders of muscles (M60-M63),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+312,M65,Synovitis and tenosynovitis,M65-M67,Disorders of synovium and tendon (M65-M67),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+313,M66,Spontaneous rupture of synovium and tendon,M65-M67,Disorders of synovium and tendon (M65-M67),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+314,M67,Other disorders of synovium and tendon,M65-M67,Disorders of synovium and tendon (M65-M67),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+315,M70,"Soft tissue disorders related to use, overuse and pressure",M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+316,M71,Other bursopathies,M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+317,M72,Fibroblastic disorders,M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+318,M75,Shoulder lesions,M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+319,M76,"Enthesopathies, lower limb, excluding foot",M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+320,M77,Other enthesopathies,M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+321,M79,"Other and unspecified soft tissue disorders, not elsewhere classified",M70-M79,Other soft tissue disorders (M70-M79),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+322,M84,Disorder of continuity of bone,M80-M85,Disorders of bone density and structure (M80-M85),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+323,M86,Osteomyelitis,M86-M90,Other osteopathies (M86-M90),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+324,M89,Other disorders of bone,M86-M90,Other osteopathies (M86-M90),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+325,M94,Other disorders of cartilage,M91-M94,Chondropathies (M91-M94),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+326,M96,"Intraoperative and postprocedural complications and disorders of musculoskeletal system, not elsewhere classified",M96,"Intraoperative and postprocedural complications and disorders of musculoskeletal system, not elsewhere classified (M96)",13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+327,M97,Periprosthetic fracture around internal prosthetic joint,M97,Periprosthetic fracture around internal prosthetic joint (M97),13,Diseases of the musculoskeletal system and connective tissue (M00-M99)
+328,N10,Acute pyelonephritis,N10-N16,Renal tubulo-interstitial diseases (N10-N16),14,Diseases of the genitourinary system (N00-N99)
+329,N12,"Tubulo-interstitial nephritis, not specified as acute or chronic",N10-N16,Renal tubulo-interstitial diseases (N10-N16),14,Diseases of the genitourinary system (N00-N99)
+330,N13,Obstructive and reflux uropathy,N10-N16,Renal tubulo-interstitial diseases (N10-N16),14,Diseases of the genitourinary system (N00-N99)
+331,N17,Acute kidney failure,N17-N19,Acute kidney failure and chronic kidney disease (N17-N19),14,Diseases of the genitourinary system (N00-N99)
+332,N18,Chronic kidney disease (CKD),N17-N19,Acute kidney failure and chronic kidney disease (N17-N19),14,Diseases of the genitourinary system (N00-N99)
+333,N19,Unspecified kidney failure,N17-N19,Acute kidney failure and chronic kidney disease (N17-N19),14,Diseases of the genitourinary system (N00-N99)
+334,N20,Calculus of kidney and ureter,N20-N23,Urolithiasis (N20-N23),14,Diseases of the genitourinary system (N00-N99)
+335,N21,Calculus of lower urinary tract,N20-N23,Urolithiasis (N20-N23),14,Diseases of the genitourinary system (N00-N99)
+336,N23,Unspecified renal colic,N20-N23,Urolithiasis (N20-N23),14,Diseases of the genitourinary system (N00-N99)
+337,N28,"Other disorders of kidney and ureter, not elsewhere classified",N25-N29,Other disorders of kidney and ureter (N25-N29),14,Diseases of the genitourinary system (N00-N99)
+338,N30,Cystitis,N30-N39,Other diseases of the urinary system (N30-N39),14,Diseases of the genitourinary system (N00-N99)
+339,N32,Other disorders of bladder,N30-N39,Other diseases of the urinary system (N30-N39),14,Diseases of the genitourinary system (N00-N99)
+340,N34,Urethritis and urethral syndrome,N30-N39,Other diseases of the urinary system (N30-N39),14,Diseases of the genitourinary system (N00-N99)
+341,N39,Other disorders of urinary system,N30-N39,Other diseases of the urinary system (N30-N39),14,Diseases of the genitourinary system (N00-N99)
+342,N40,Benign prostatic hyperplasia,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+343,N41,Inflammatory diseases of prostate,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+344,N43,Hydrocele and spermatocele,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+345,N44,Noninflammatory disorders of testis,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+346,N45,Orchitis and epididymitis,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+347,N47,Disorders of prepuce,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+348,N48,Other disorders of penis,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+349,N49,"Inflammatory disorders of male genital organs, not elsewhere classified",N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+350,N50,Other and unspecified disorders of male genital organs,N40-N53,Diseases of male genital organs (N40-N53),14,Diseases of the genitourinary system (N00-N99)
+351,N61,Inflammatory disorders of breast,N60-N65,Disorders of breast (N60-N65),14,Diseases of the genitourinary system (N00-N99)
+352,N63,Unspecified lump in breast,N60-N65,Disorders of breast (N60-N65),14,Diseases of the genitourinary system (N00-N99)
+353,N64,Other disorders of breast,N60-N65,Disorders of breast (N60-N65),14,Diseases of the genitourinary system (N00-N99)
+354,N70,Salpingitis and oophoritis,N70-N77,Inflammatory diseases of female pelvic organs (N70-N77),14,Diseases of the genitourinary system (N00-N99)
+355,N72,Inflammatory disease of cervix uteri,N70-N77,Inflammatory diseases of female pelvic organs (N70-N77),14,Diseases of the genitourinary system (N00-N99)
+356,N73,Other female pelvic inflammatory diseases,N70-N77,Inflammatory diseases of female pelvic organs (N70-N77),14,Diseases of the genitourinary system (N00-N99)
+357,N75,Diseases of Bartholin's gland,N70-N77,Inflammatory diseases of female pelvic organs (N70-N77),14,Diseases of the genitourinary system (N00-N99)
+358,N76,Other inflammation of vagina and vulva,N70-N77,Inflammatory diseases of female pelvic organs (N70-N77),14,Diseases of the genitourinary system (N00-N99)
+359,N80,Endometriosis,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+360,N83,"Noninflammatory disorders of ovary, fallopian tube and broad ligament",N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+361,N89,Other noninflammatory disorders of vagina,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+362,N92,"Excessive, frequent and irregular menstruation",N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+363,N93,Other abnormal uterine and vaginal bleeding,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+364,N94,Pain and other conditions associated with female genital organs and menstrual cycle,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+365,N95,Menopausal and other perimenopausal disorders,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+366,N98,Complications associated with artificial fertilization,N80-N98,Noninflammatory disorders of female genital tract (N80-N98),14,Diseases of the genitourinary system (N00-N99)
+367,N99,"Intraoperative and postprocedural complications and disorders of genitourinary system, not elsewhere classified",N99,"Intraoperative and postprocedural complications and disorders of genitourinary system, not elsewhere classified (N99)",14,Diseases of the genitourinary system (N00-N99)
+368,O00,Ectopic pregnancy,O00-O08,Pregnancy with abortive outcome (O00-O08),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+369,O02,Other abnormal products of conception,O00-O08,Pregnancy with abortive outcome (O00-O08),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+370,O03,Spontaneous abortion,O00-O08,Pregnancy with abortive outcome (O00-O08),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+371,O04,Complications following (induced) termination of pregnancy,O00-O08,Pregnancy with abortive outcome (O00-O08),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+372,O14,Pre-eclampsia,O10-O16,"Edema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium (O10-O16)",15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+373,O20,Hemorrhage in early pregnancy,O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+374,O21,Excessive vomiting in pregnancy,O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+375,O22,Venous complications and hemorrhoids in pregnancy,O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+376,O23,Infections of genitourinary tract in pregnancy,O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+377,O24,"Diabetes mellitus in pregnancy, childbirth, and the puerperium",O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+378,O26,Maternal care for other conditions predominantly related to pregnancy,O20-O29,Other maternal disorders predominantly related to pregnancy (O20-O29),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+379,O34,Maternal care for abnormality of pelvic organs,O30-O48,Maternal care related to the fetus and amniotic cavity and possible delivery problems (O30-O48),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+380,O36,Maternal care for other fetal problems,O30-O48,Maternal care related to the fetus and amniotic cavity and possible delivery problems (O30-O48),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+381,O42,Premature rupture of membranes,O30-O48,Maternal care related to the fetus and amniotic cavity and possible delivery problems (O30-O48),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+382,O46,"Antepartum hemorrhage, not elsewhere classified",O30-O48,Maternal care related to the fetus and amniotic cavity and possible delivery problems (O30-O48),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+383,O72,Postpartum hemorrhage,O60-O77,Complications of labor and delivery (O60-O77),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+384,O86,Other puerperal infections,O85-O92,Complications predominantly related to the puerperium (O85-O92),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+385,O90,"Complications of the puerperium, not elsewhere classified",O85-O92,Complications predominantly related to the puerperium (O85-O92),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+386,O91,"Infections of breast associated with pregnancy, the puerperium and lactation",O85-O92,Complications predominantly related to the puerperium (O85-O92),15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+387,O98,"Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",O94-O9A,"Other obstetric conditions, not elsewhere classified (O94-O9A)",15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+388,O99,"Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",O94-O9A,"Other obstetric conditions, not elsewhere classified (O94-O9A)",15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+389,O9A,"Maternal malignant neoplasms, traumatic injuries and abuse classifiable elsewhere but complicating pregnancy, childbirth and the puerperium",O94-O9A,"Other obstetric conditions, not elsewhere classified (O94-O9A)",15,"Pregnancy, childbirth and the puerperium (O00-O9A)"
+390,R00,Abnormalities of heart beat,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+391,R04,Hemorrhage from respiratory passages,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+392,R05,Cough,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+393,R06,Abnormalities of breathing,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+394,R07,Pain in throat and chest,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+395,R09,Other symptoms and signs involving the circulatory and respiratory system,R00-R09,Symptoms and signs involving the circulatory and respiratory systems (R00-R09),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+396,R10,Abdominal and pelvic pain,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+397,R11,Nausea and vomiting,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+398,R13,Aphagia and dysphagia,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+399,R14,Flatulence and related conditions,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+400,R16,"Hepatomegaly and splenomegaly, not elsewhere classified",R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+401,R17,Unspecified jaundice,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+402,R18,Ascites,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+403,R19,Other symptoms and signs involving the digestive system and abdomen,R10-R19,Symptoms and signs involving the digestive system and abdomen (R10-R19),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+404,R20,Disturbances of skin sensation,R20-R23,Symptoms and signs involving the skin and subcutaneous tissue (R20-R23),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+405,R21,Rash and other nonspecific skin eruption,R20-R23,Symptoms and signs involving the skin and subcutaneous tissue (R20-R23),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+406,R22,"Localized swelling, mass and lump of skin and subcutaneous tissue",R20-R23,Symptoms and signs involving the skin and subcutaneous tissue (R20-R23),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+407,R23,Other skin changes,R20-R23,Symptoms and signs involving the skin and subcutaneous tissue (R20-R23),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+408,R25,Abnormal involuntary movements,R25-R29,Symptoms and signs involving the nervous and musculoskeletal systems (R25-R29),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+409,R26,Abnormalities of gait and mobility,R25-R29,Symptoms and signs involving the nervous and musculoskeletal systems (R25-R29),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+410,R27,Other lack of coordination,R25-R29,Symptoms and signs involving the nervous and musculoskeletal systems (R25-R29),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+411,R29,Other symptoms and signs involving the nervous and musculoskeletal systems,R25-R29,Symptoms and signs involving the nervous and musculoskeletal systems (R25-R29),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+412,R30,Pain associated with micturition,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+413,R31,Hematuria,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+414,R32,Unspecified urinary incontinence,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+415,R33,Retention of urine,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+416,R35,Polyuria,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+417,R36,Urethral discharge,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+418,R39,Other and unspecified symptoms and signs involving the genitourinary system,R30-R39,Symptoms and signs involving the genitourinary system (R30-R39),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+419,R40,"Somnolence, stupor and coma",R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior (R40-R46)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+420,R41,Other symptoms and signs involving cognitive functions and awareness,R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior (R40-R46)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+421,R42,Dizziness and giddiness,R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior (R40-R46)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+422,R44,Other symptoms and signs involving general sensations and perceptions,R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior (R40-R46)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+423,R45,Symptoms and signs involving emotional state,R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior (R40-R46)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+424,R47,"Speech disturbances, not elsewhere classified",R47-R49,Symptoms and signs involving speech and voice (R47-R49),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+425,R50,Fever of other and unknown origin,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+426,R51,Headache,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+427,R52,"Pain, unspecified",R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+428,R53,Malaise and fatigue,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+429,R55,Syncope and collapse,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+430,R56,"Convulsions, not elsewhere classified",R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+431,R57,"Shock, not elsewhere classified",R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+432,R58,"Hemorrhage, not elsewhere classified",R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+433,R59,Enlarged lymph nodes,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+434,R60,"Edema, not elsewhere classified",R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+435,R61,Generalized hyperhidrosis,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+436,R62,Lack of expected normal physiological development in childhood and adults,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+437,R63,Symptoms and signs concerning food and fluid intake,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+438,R65,Symptoms and signs specifically associated with systemic inflammation and infection,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+439,R68,Other general symptoms and signs,R50-R69,General symptoms and signs (R50-R69),18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+440,R73,Elevated blood glucose level,R70-R79,"Abnormal findings on examination of blood, without diagnosis (R70-R79)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+441,R74,Abnormal serum enzyme levels,R70-R79,"Abnormal findings on examination of blood, without diagnosis (R70-R79)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+442,R76,Other abnormal immunological findings in serum,R70-R79,"Abnormal findings on examination of blood, without diagnosis (R70-R79)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+443,R78,"Findings of drugs and other substances, not normally found in blood",R70-R79,"Abnormal findings on examination of blood, without diagnosis (R70-R79)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+444,R79,Other abnormal findings of blood chemistry,R70-R79,"Abnormal findings on examination of blood, without diagnosis (R70-R79)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+445,R87,Abnormal findings in specimens from female genital organs,R83-R89,"Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis (R83-R89)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+446,R91,Abnormal findings on diagnostic imaging of lung,R90-R94,"Abnormal findings on diagnostic imaging and in function studies, without diagnosis (R90-R94)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+447,R93,Abnormal findings on diagnostic imaging of other body structures,R90-R94,"Abnormal findings on diagnostic imaging and in function studies, without diagnosis (R90-R94)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+448,R94,Abnormal results of function studies,R90-R94,"Abnormal findings on diagnostic imaging and in function studies, without diagnosis (R90-R94)",18,"Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified (R00-R99)"
+449,S00,Superficial injury of head,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+450,S01,Open wound of head,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+451,S02,Fracture of skull and facial bones,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+452,S03,Dislocation and sprain of joints and ligaments of head,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+453,S05,Injury of eye and orbit,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+454,S06,Intracranial injury,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+455,S09,Other and unspecified injuries of head,S00-S09,Injuries to the head (S00-S09),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+456,S10,Superficial injury of neck,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+457,S11,Open wound of neck,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+458,S12,Fracture of cervical vertebra and other parts of neck,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+459,S13,Dislocation and sprain of joints and ligaments at neck level,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+460,S14,Injury of nerves and spinal cord at neck level,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+461,S16,"Injury of muscle, fascia and tendon at neck level",S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+462,S19,Other specified and unspecified injuries of neck,S10-S19,Injuries to the neck (S10-S19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+463,S20,Superficial injury of thorax,S20-S29,Injuries to the thorax (S20-S29),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+464,S21,Open wound of thorax,S20-S29,Injuries to the thorax (S20-S29),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+465,S22,"Fracture of rib(s), sternum and thoracic spine",S20-S29,Injuries to the thorax (S20-S29),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+466,S27,Injury of other and unspecified intrathoracic organs,S20-S29,Injuries to the thorax (S20-S29),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+467,S29,Other and unspecified injuries of thorax,S20-S29,Injuries to the thorax (S20-S29),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+468,S30,"Superficial injury of abdomen, lower back, pelvis and external genitals",S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+469,S31,"Open wound of abdomen, lower back, pelvis and external genitals",S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+470,S32,Fracture of lumbar spine and pelvis,S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+471,S33,Dislocation and sprain of joints and ligaments of lumbar spine and pelvis,S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+472,S36,Injury of intra-abdominal organs,S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+473,S37,Injury of urinary and pelvic organs,S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+474,S39,"Other and unspecified injuries of abdomen, lower back, pelvis and external genitals",S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals (S30-S39)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+475,S40,Superficial injury of shoulder and upper arm,S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+476,S41,Open wound of shoulder and upper arm,S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+477,S42,Fracture of shoulder and upper arm,S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+478,S43,Dislocation and sprain of joints and ligaments of shoulder girdle,S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+479,S46,"Injury of muscle, fascia and tendon at shoulder and upper arm level",S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+480,S49,Other and unspecified injuries of shoulder and upper arm,S40-S49,Injuries to the shoulder and upper arm (S40-S49),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+481,S50,Superficial injury of elbow and forearm,S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+482,S51,Open wound of elbow and forearm,S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+483,S52,Fracture of forearm,S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+484,S53,Dislocation and sprain of joints and ligaments of elbow,S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+485,S56,"Injury of muscle, fascia and tendon at forearm level",S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+486,S59,Other and unspecified injuries of elbow and forearm,S50-S59,Injuries to the elbow and forearm (S50-S59),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+487,S60,"Superficial injury of wrist, hand and fingers",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+488,S61,"Open wound of wrist, hand and fingers",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+489,S62,Fracture at wrist and hand level,S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+490,S63,Dislocation and sprain of joints and ligaments at wrist and hand level,S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+491,S64,Injury of nerves at wrist and hand level,S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+492,S65,Injury of blood vessels at wrist and hand level,S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+493,S66,"Injury of muscle, fascia and tendon at wrist and hand level",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+494,S67,"Crushing injury of wrist, hand and fingers",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+495,S68,"Traumatic amputation of wrist, hand and fingers",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+496,S69,"Other and unspecified injuries of wrist, hand and finger(s)",S60-S69,"Injuries to the wrist, hand and fingers (S60-S69)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+497,S70,Superficial injury of hip and thigh,S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+498,S71,Open wound of hip and thigh,S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+499,S72,Fracture of femur,S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+500,S73,Dislocation and sprain of joint and ligaments of hip,S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+501,S76,"Injury of muscle, fascia and tendon at hip and thigh level",S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+502,S79,Other and unspecified injuries of hip and thigh,S70-S79,Injuries to the hip and thigh (S70-S79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+503,S80,Superficial injury of knee and lower leg,S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+504,S81,Open wound of knee and lower leg,S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+505,S82,"Fracture of lower leg, including ankle",S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+506,S83,Dislocation and sprain of joints and ligaments of knee,S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+507,S86,"Injury of muscle, fascia and tendon at lower leg level",S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+508,S89,Other and unspecified injuries of lower leg,S80-S89,Injuries to the knee and lower leg (S80-S89),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+509,S90,"Superficial injury of ankle, foot and toes",S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+510,S91,"Open wound of ankle, foot and toes",S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+511,S92,"Fracture of foot and toe, except ankle",S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+512,S93,"Dislocation and sprain of joints and ligaments at ankle, foot and toe level",S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+513,S96,Injury of muscle and tendon at ankle and foot level,S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+514,S97,Crushing injury of ankle and foot,S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+515,S99,Other and unspecified injuries of ankle and foot,S90-S99,Injuries to the ankle and foot (S90-S99),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+516,T14,Injury of unspecified body region,T14,Injury of unspecified body region (T14),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+517,T15,Foreign body on external eye,T15-T19,Effects of foreign body entering through natural orifice (T15-T19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+518,T16,Foreign body in ear,T15-T19,Effects of foreign body entering through natural orifice (T15-T19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+519,T17,Foreign body in respiratory tract,T15-T19,Effects of foreign body entering through natural orifice (T15-T19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+520,T18,Foreign body in alimentary tract,T15-T19,Effects of foreign body entering through natural orifice (T15-T19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+521,T19,Foreign body in genitourinary tract,T15-T19,Effects of foreign body entering through natural orifice (T15-T19),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+522,T20,"Burn and corrosion of head, face, and neck",T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+523,T21,Burn and corrosion of trunk,T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+524,T22,"Burn and corrosion of shoulder and upper limb, except wrist and hand",T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+525,T23,Burn and corrosion of wrist and hand,T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+526,T24,"Burn and corrosion of lower limb, except ankle and foot",T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+527,T25,Burn and corrosion of ankle and foot,T20-T25,"Burns and corrosions of external body surface, specified by site (T20-T25)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+528,T33,Superficial frostbite,T33-T34,Frostbite (T33-T34),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+529,T36,"Poisoning by, adverse effect of and underdosing of systemic antibiotics",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+530,T38,"Poisoning by, adverse effect of and underdosing of hormones and their synthetic substitutes and antagonists, not elsewhere classified",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+531,T39,"Poisoning by, adverse effect of and underdosing of nonopioid analgesics, antipyretics and antirheumatics",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+532,T40,"Poisoning by, adverse effect of and underdosing of narcotics and psychodysleptics [hallucinogens]",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+533,T42,"Poisoning by, adverse effect of and underdosing of antiepileptic, sedative- hypnotic and antiparkinsonism drugs",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+534,T43,"Poisoning by, adverse effect of and underdosing of psychotropic drugs, not elsewhere classified",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+535,T44,"Poisoning by, adverse effect of and underdosing of drugs primarily affecting the autonomic nervous system",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+536,T45,"Poisoning by, adverse effect of and underdosing of primarily systemic and hematological agents, not elsewhere classified",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+537,T46,"Poisoning by, adverse effect of and underdosing of agents primarily affecting the cardiovascular system",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+538,T48,"Poisoning by, adverse effect of and underdosing of agents primarily acting on smooth and skeletal muscles and the respiratory system",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+539,T50,"Poisoning by, adverse effect of and underdosing of diuretics and other and unspecified drugs, medicaments and biological substances",T36-T50,"Poisoning by, adverse effects of and underdosing of drugs, medicaments and biological substances (T36-T50)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+540,T54,Toxic effect of corrosive substances,T51-T65,Toxic effects of substances chiefly nonmedicinal as to source (T51-T65),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+541,T59,"Toxic effect of other gases, fumes and vapors",T51-T65,Toxic effects of substances chiefly nonmedicinal as to source (T51-T65),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+542,T63,Toxic effect of contact with venomous animals and plants,T51-T65,Toxic effects of substances chiefly nonmedicinal as to source (T51-T65),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+543,T65,Toxic effect of other and unspecified substances,T51-T65,Toxic effects of substances chiefly nonmedicinal as to source (T51-T65),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+544,T68,Hypothermia,T66-T78,Other and unspecified effects of external causes (T66-T78),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+545,T75,Other and unspecified effects of other external causes,T66-T78,Other and unspecified effects of external causes (T66-T78),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+546,T76,"Adult and child abuse, neglect and other maltreatment, suspected",T66-T78,Other and unspecified effects of external causes (T66-T78),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+547,T78,"Adverse effects, not elsewhere classified",T66-T78,Other and unspecified effects of external causes (T66-T78),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+548,T79,"Certain early complications of trauma, not elsewhere classified",T79,Certain early complications of trauma (T79),19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+549,T80,"Complications following infusion, transfusion and therapeutic injection",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+550,T81,"Complications of procedures, not elsewhere classified",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+551,T82,"Complications of cardiac and vascular prosthetic devices, implants and grafts",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+552,T83,"Complications of genitourinary prosthetic devices, implants and grafts",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+553,T84,"Complications of internal orthopedic prosthetic devices, implants and grafts",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+554,T85,"Complications of other internal prosthetic devices, implants and grafts",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+555,T87,Complications peculiar to reattachment and amputation,T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+556,T88,"Other complications of surgical and medical care, not elsewhere classified",T80-T88,"Complications of surgical and medical care, not elsewhere classified (T80-T88)",19,"Injury, poisoning and certain other consequences of external causes (S00-T88)"
+557,Z02,Encounter for administrative examination,Z00-Z13,Persons encountering health services for examinations (Z00-Z13),21,Factors influencing health status and contact with health services (Z00-Z99)
+558,Z03,Encounter for medical observation for suspected diseases and conditions ruled out,Z00-Z13,Persons encountering health services for examinations (Z00-Z13),21,Factors influencing health status and contact with health services (Z00-Z99)
+559,Z04,Encounter for examination and observation for other reasons,Z00-Z13,Persons encountering health services for examinations (Z00-Z13),21,Factors influencing health status and contact with health services (Z00-Z99)
+560,Z09,Encounter for follow-up examination after completed treatment for conditions other than malignant neoplasm,Z00-Z13,Persons encountering health services for examinations (Z00-Z13),21,Factors influencing health status and contact with health services (Z00-Z99)
+561,Z20,Contact with and (suspected) exposure to communicable diseases,Z20-Z29,Persons with potential health hazards related to communicable diseases (Z20-Z29),21,Factors influencing health status and contact with health services (Z00-Z99)
+562,Z23,Encounter for immunization,Z20-Z29,Persons with potential health hazards related to communicable diseases (Z20-Z29),21,Factors influencing health status and contact with health services (Z00-Z99)
+563,Z32,Encounter for pregnancy test and childbirth and childcare instruction,Z30-Z39,Persons encountering health services in circumstances related to reproduction (Z30-Z39),21,Factors influencing health status and contact with health services (Z00-Z99)
+564,Z43,Encounter for attention to artificial openings,Z40-Z53,Encounters for other specific health care (Z40-Z53),21,Factors influencing health status and contact with health services (Z00-Z99)
+565,Z45,Encounter for adjustment and management of implanted device,Z40-Z53,Encounters for other specific health care (Z40-Z53),21,Factors influencing health status and contact with health services (Z00-Z99)
+566,Z46,Encounter for fitting and adjustment of other devices,Z40-Z53,Encounters for other specific health care (Z40-Z53),21,Factors influencing health status and contact with health services (Z00-Z99)
+567,Z47,Orthopedic aftercare,Z40-Z53,Encounters for other specific health care (Z40-Z53),21,Factors influencing health status and contact with health services (Z00-Z99)
+568,Z48,Encounter for other postprocedural aftercare,Z40-Z53,Encounters for other specific health care (Z40-Z53),21,Factors influencing health status and contact with health services (Z00-Z99)
+569,Z76,Persons encountering health services in other circumstances,Z69-Z76,Persons encountering health services in other circumstances (Z69-Z76),21,Factors influencing health status and contact with health services (Z00-Z99)
+570,Z77,Other contact with and (suspected) exposures hazardous to health,Z77-Z99,Persons with potential health hazards related to family and personal history and certain conditions influencing health status (Z77-Z99),21,Factors influencing health status and contact with health services (Z00-Z99)

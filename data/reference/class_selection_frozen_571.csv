@@ -1,0 +1,572 @@
+icd_category3,train_stays,train_subjects,rank,icd_chapter,selected_top200,evaluation_label,hierarchical_leaf
+R10,11651,8928,1,XVIII. Síntomas y hallazgos (R00-R99),True,R10,R10
+R07,8643,6957,2,XVIII. Síntomas y hallazgos (R00-R99),True,R07,R07
+M54,4872,4234,3,XIII. Musculoesquelético (M00-M99),True,M54,M54
+M25,3285,2902,4,XIII. Musculoesquelético (M00-M99),True,M25,M25
+F10,3172,1754,5,V. Trastornos mentales (F01-F99),True,F10,F10
+R41,3132,2671,6,XVIII. Síntomas y hallazgos (R00-R99),True,R41,R41
+R51,3034,2696,7,XVIII. Síntomas y hallazgos (R00-R99),True,R51,R51
+R06,2879,2451,8,XVIII. Síntomas y hallazgos (R00-R99),True,R06,R06
+R55,2723,2562,9,XVIII. Síntomas y hallazgos (R00-R99),True,R55,R55
+M79,2633,2343,10,XIII. Musculoesquelético (M00-M99),True,M79,M79
+J18,2580,2262,11,X. Sistema respiratorio (J00-J99),True,J18,J18
+F32,2549,1969,12,V. Trastornos mentales (F01-F99),True,F32,F32
+R53,2514,2282,13,XVIII. Síntomas y hallazgos (R00-R99),True,R53,R53
+N39,2398,1902,14,XIV. Sistema genitourinario (N00-N99),True,N39,N39
+R50,2317,1978,15,XVIII. Síntomas y hallazgos (R00-R99),True,R50,R50
+R11,2307,2029,16,XVIII. Síntomas y hallazgos (R00-R99),True,R11,R11
+L03,2238,1926,17,XII. Piel y tejido subcutáneo (L00-L99),True,L03,L03
+R42,2194,2022,18,XVIII. Síntomas y hallazgos (R00-R99),True,R42,R42
+K92,1984,1620,19,XI. Sistema digestivo (K00-K95),True,K92,K92
+I50,1589,1188,20,IX. Sistema circulatorio (I00-I99),True,I50,I50
+S61,1478,1421,21,XIX. Lesiones y otras consecuencias (S00-T88),True,S61,S61
+R00,1448,1346,22,XVIII. Síntomas y hallazgos (R00-R99),True,R00,R00
+S09,1314,1277,23,XIX. Lesiones y otras consecuencias (S00-T88),True,S09,S09
+S01,1294,1236,24,XIX. Lesiones y otras consecuencias (S00-T88),True,S01,S01
+S06,1285,1246,25,XIX. Lesiones y otras consecuencias (S00-T88),True,S06,S06
+N17,1137,1029,26,XIV. Sistema genitourinario (N00-N99),True,N17,N17
+O26,1116,965,27,"XV. Embarazo, parto y puerperio (O00-O9A)",True,O26,O26
+R05,1020,943,28,XVIII. Síntomas y hallazgos (R00-R99),True,R05,R05
+J02,997,929,29,X. Sistema respiratorio (J00-J99),True,J02,J02
+G40,996,728,30,VI. Sistema nervioso (G00-G99),True,G40,G40
+I63,988,969,31,IX. Sistema circulatorio (I00-I99),True,I63,I63
+A41,919,867,32,I. Infecciosas y parasitarias (A00-B99),True,A41,A41
+J45,910,664,33,X. Sistema respiratorio (J00-J99),True,J45,J45
+E87,903,805,34,IV. Endocrinas y metabólicas (E00-E89),True,E87,E87
+K56,896,720,35,XI. Sistema digestivo (K00-K95),True,K56,K56
+I48,881,766,36,IX. Sistema circulatorio (I00-I99),True,I48,I48
+R45,861,753,37,XVIII. Síntomas y hallazgos (R00-R99),True,R45,R45
+D64,859,742,38,III. Sangre e inmunidad (D50-D89),True,D64,D64
+R19,858,794,39,XVIII. Síntomas y hallazgos (R00-R99),True,R19,R19
+R20,842,800,40,XVIII. Síntomas y hallazgos (R00-R99),True,R20,R20
+I21,802,774,41,IX. Sistema circulatorio (I00-I99),True,I21,I21
+E11,785,655,42,IV. Endocrinas y metabólicas (E00-E89),True,E11,E11
+S00,779,760,43,XIX. Lesiones y otras consecuencias (S00-T88),True,S00,S00
+S72,776,762,44,XIX. Lesiones y otras consecuencias (S00-T88),True,S72,S72
+S82,773,764,45,XIX. Lesiones y otras consecuencias (S00-T88),True,S82,S82
+L02,766,673,46,XII. Piel y tejido subcutáneo (L00-L99),True,L02,L02
+T81,712,654,47,XIX. Lesiones y otras consecuencias (S00-T88),True,T81,T81
+S22,711,696,48,XIX. Lesiones y otras consecuencias (S00-T88),True,S22,S22
+J44,699,443,49,X. Sistema respiratorio (J00-J99),True,J44,J44
+F41,692,624,50,V. Trastornos mentales (F01-F99),True,F41,F41
+T78,692,618,51,XIX. Lesiones y otras consecuencias (S00-T88),True,T78,T78
+S02,680,667,52,XIX. Lesiones y otras consecuencias (S00-T88),True,S02,S02
+K62,670,626,53,XI. Sistema digestivo (K00-K95),True,K62,K62
+E10,627,426,54,IV. Endocrinas y metabólicas (E00-E89),True,E10,E10
+R26,610,395,55,XVIII. Síntomas y hallazgos (R00-R99),True,R26,R26
+S93,604,596,56,XIX. Lesiones y otras consecuencias (S00-T88),True,S93,S93
+K52,586,570,57,XI. Sistema digestivo (K00-K95),True,K52,K52
+S52,569,559,58,XIX. Lesiones y otras consecuencias (S00-T88),True,S52,S52
+K85,561,473,59,XI. Sistema digestivo (K00-K95),True,K85,K85
+R21,561,537,60,XVIII. Síntomas y hallazgos (R00-R99),True,R21,R21
+R04,554,465,61,XVIII. Síntomas y hallazgos (R00-R99),True,R04,R04
+I10,523,475,62,IX. Sistema circulatorio (I00-I99),True,I10,I10
+J06,523,505,63,X. Sistema respiratorio (J00-J99),True,J06,J06
+J11,505,501,64,X. Sistema respiratorio (J00-J99),True,J11,J11
+B34,493,486,65,I. Infecciosas y parasitarias (A00-B99),True,B34,B34
+N20,491,453,66,XIV. Sistema genitourinario (N00-N99),True,N20,N20
+K57,484,421,67,XI. Sistema digestivo (K00-K95),True,K57,K57
+T82,477,357,68,XIX. Lesiones y otras consecuencias (S00-T88),True,T82,T82
+I26,474,458,69,IX. Sistema circulatorio (I00-I99),True,I26,I26
+Z04,472,463,70,XXI. Factores de contacto sanitario (Z00-Z99),True,Z04,Z04
+K35,471,457,71,XI. Sistema digestivo (K00-K95),True,K35,K35
+G89,469,431,72,VI. Sistema nervioso (G00-G99),True,G89,G89
+R31,464,405,73,XVIII. Síntomas y hallazgos (R00-R99),True,R31,R31
+S32,438,432,74,XIX. Lesiones y otras consecuencias (S00-T88),True,S32,S32
+G43,434,391,75,VI. Sistema nervioso (G00-G99),True,G43,G43
+S42,434,429,76,XIX. Lesiones y otras consecuencias (S00-T88),True,S42,S42
+R33,429,387,77,XVIII. Síntomas y hallazgos (R00-R99),True,R33,R33
+I62,426,406,78,IX. Sistema circulatorio (I00-I99),True,I62,I62
+K80,415,407,79,XI. Sistema digestivo (K00-K95),True,K80,K80
+I82,414,383,80,IX. Sistema circulatorio (I00-I99),True,I82,I82
+S16,390,386,81,XIX. Lesiones y otras consecuencias (S00-T88),True,S16,S16
+S39,389,382,82,XIX. Lesiones y otras consecuencias (S00-T88),True,S39,S39
+N93,385,353,83,XIV. Sistema genitourinario (N00-N99),True,N93,N93
+I95,384,363,84,IX. Sistema circulatorio (I00-I99),True,I95,I95
+S62,384,379,85,XIX. Lesiones y otras consecuencias (S00-T88),True,S62,S62
+H53,379,369,86,VII. Ojo y anexos (H00-H59),True,H53,H53
+S80,370,362,87,XIX. Lesiones y otras consecuencias (S00-T88),True,S80,S80
+K59,365,332,88,XI. Sistema digestivo (K00-K95),True,K59,K59
+F29,360,308,89,V. Trastornos mentales (F01-F99),True,F29,F29
+N13,353,339,90,XIV. Sistema genitourinario (N00-N99),True,N13,N13
+S92,338,335,91,XIX. Lesiones y otras consecuencias (S00-T88),True,S92,S92
+R09,335,326,92,XVIII. Síntomas y hallazgos (R00-R99),True,R09,R09
+E86,331,322,93,IV. Endocrinas y metabólicas (E00-E89),True,E86,E86
+S12,329,325,94,XIX. Lesiones y otras consecuencias (S00-T88),True,S12,S12
+R56,324,316,95,XVIII. Síntomas y hallazgos (R00-R99),True,R56,R56
+K94,307,193,96,XI. Sistema digestivo (K00-K95),True,K94,K94
+N10,303,268,97,XIV. Sistema genitourinario (N00-N99),True,N10,N10
+N12,293,271,98,XIV. Sistema genitourinario (N00-N99),True,N12,N12
+G93,290,285,99,VI. Sistema nervioso (G00-G99),True,G93,G93
+S60,288,287,100,XIX. Lesiones y otras consecuencias (S00-T88),True,S60,S60
+G45,279,263,101,VI. Sistema nervioso (G00-G99),True,G45,G45
+O20,273,251,102,"XV. Embarazo, parto y puerperio (O00-O9A)",True,O20,O20
+T85,265,231,103,XIX. Lesiones y otras consecuencias (S00-T88),True,T85,T85
+K83,264,241,104,XI. Sistema digestivo (K00-K95),True,K83,K83
+J90,256,232,105,X. Sistema respiratorio (J00-J99),True,J90,J90
+S43,250,241,106,XIX. Lesiones y otras consecuencias (S00-T88),True,S43,S43
+I47,249,222,107,IX. Sistema circulatorio (I00-I99),True,I47,I47
+T83,244,171,108,XIX. Lesiones y otras consecuencias (S00-T88),True,T83,T83
+R60,242,232,109,XVIII. Síntomas y hallazgos (R00-R99),True,R60,R60
+S20,241,237,110,XIX. Lesiones y otras consecuencias (S00-T88),True,S20,S20
+I46,232,231,111,IX. Sistema circulatorio (I00-I99),True,I46,I46
+S90,230,228,112,XIX. Lesiones y otras consecuencias (S00-T88),True,S90,S90
+I20,229,222,113,IX. Sistema circulatorio (I00-I99),True,I20,I20
+R30,223,211,114,XVIII. Síntomas y hallazgos (R00-R99),True,R30,R30
+T40,219,207,115,XIX. Lesiones y otras consecuencias (S00-T88),True,T40,T40
+D70,218,196,116,III. Sangre e inmunidad (D50-D89),True,D70,D70
+R22,217,210,117,XVIII. Síntomas y hallazgos (R00-R99),True,R22,R22
+S81,217,205,118,XIX. Lesiones y otras consecuencias (S00-T88),True,S81,S81
+S83,215,213,119,XIX. Lesiones y otras consecuencias (S00-T88),True,S83,S83
+S89,210,209,120,XIX. Lesiones y otras consecuencias (S00-T88),True,S89,S89
+S63,209,208,121,XIX. Lesiones y otras consecuencias (S00-T88),True,S63,S63
+I60,206,200,122,IX. Sistema circulatorio (I00-I99),True,I60,I60
+L50,205,192,123,XII. Piel y tejido subcutáneo (L00-L99),True,L50,L50
+L76,204,196,124,XII. Piel y tejido subcutáneo (L00-L99),True,L76,L76
+R87,204,192,125,XVIII. Síntomas y hallazgos (R00-R99),True,R87,R87
+R47,203,195,126,XVIII. Síntomas y hallazgos (R00-R99),True,R47,R47
+S05,201,199,127,XIX. Lesiones y otras consecuencias (S00-T88),True,S05,S05
+F31,196,178,128,V. Trastornos mentales (F01-F99),True,F31,F31
+H81,194,191,129,VIII. Oído y mastoides (H60-H95),True,H81,H81
+K08,192,189,130,XI. Sistema digestivo (K00-K95),True,K08,K08
+I61,191,189,131,IX. Sistema circulatorio (I00-I99),True,I61,I61
+T18,190,165,132,XIX. Lesiones y otras consecuencias (S00-T88),True,T18,T18
+I71,189,172,133,IX. Sistema circulatorio (I00-I99),True,I71,I71
+K72,187,155,134,XI. Sistema digestivo (K00-K95),True,K72,K72
+N83,186,179,135,XIV. Sistema genitourinario (N00-N99),True,N83,N83
+M62,182,181,136,XIII. Musculoesquelético (M00-M99),True,M62,M62
+S51,182,169,137,XIX. Lesiones y otras consecuencias (S00-T88),True,S51,S51
+R44,181,155,138,XVIII. Síntomas y hallazgos (R00-R99),True,R44,R44
+K81,180,178,139,XI. Sistema digestivo (K00-K95),True,K81,K81
+S99,177,177,140,XIX. Lesiones y otras consecuencias (S00-T88),True,S99,S99
+S70,172,171,141,XIX. Lesiones y otras consecuencias (S00-T88),True,S70,S70
+K70,171,132,142,XI. Sistema digestivo (K00-K95),True,K70,K70
+R62,171,169,143,XVIII. Síntomas y hallazgos (R00-R99),True,R62,R62
+S69,171,169,144,XIX. Lesiones y otras consecuencias (S00-T88),True,S69,S69
+M10,170,146,145,XIII. Musculoesquelético (M00-M99),True,M10,M10
+K04,169,166,146,XI. Sistema digestivo (K00-K95),True,K04,K04
+R17,169,161,147,XVIII. Síntomas y hallazgos (R00-R99),True,R17,R17
+F20,168,131,148,V. Trastornos mentales (F01-F99),True,F20,F20
+H57,168,165,149,VII. Ojo y anexos (H00-H59),True,H57,H57
+J09,168,166,150,X. Sistema respiratorio (J00-J99),True,J09,J09
+S91,168,164,151,XIX. Lesiones y otras consecuencias (S00-T88),True,S91,S91
+J96,166,160,152,X. Sistema respiratorio (J00-J99),True,J96,J96
+N50,166,162,153,XIV. Sistema genitourinario (N00-N99),True,N50,N50
+H10,162,159,154,VII. Ojo y anexos (H00-H59),True,H10,H10
+B02,161,159,155,I. Infecciosas y parasitarias (A00-B99),True,B02,B02
+K61,160,139,156,XI. Sistema digestivo (K00-K95),True,K61,K61
+F19,156,128,157,V. Trastornos mentales (F01-F99),True,F19,F19
+R13,156,149,158,XVIII. Síntomas y hallazgos (R00-R99),True,R13,R13
+S46,156,153,159,XIX. Lesiones y otras consecuencias (S00-T88),True,S46,S46
+K65,155,144,160,XI. Sistema digestivo (K00-K95),True,K65,K65
+K86,154,120,161,XI. Sistema digestivo (K00-K95),True,K86,K86
+T84,151,125,162,XIX. Lesiones y otras consecuencias (S00-T88),True,T84,T84
+Z48,150,144,163,XXI. Factores de contacto sanitario (Z00-Z99),True,Z48,Z48
+S40,145,145,164,XIX. Lesiones y otras consecuencias (S00-T88),True,S40,S40
+O21,143,116,165,"XV. Embarazo, parto y puerperio (O00-O9A)",True,O21,O21
+R18,143,121,166,XVIII. Síntomas y hallazgos (R00-R99),True,R18,R18
+R78,142,135,167,XVIII. Síntomas y hallazgos (R00-R99),True,R78,R78
+S50,142,139,168,XIX. Lesiones y otras consecuencias (S00-T88),True,S50,S50
+K64,139,130,169,XI. Sistema digestivo (K00-K95),True,K64,K64
+H60,138,131,170,VIII. Oído y mastoides (H60-H95),True,H60,H60
+N45,138,133,171,XIV. Sistema genitourinario (N00-N99),True,N45,N45
+I31,137,127,172,IX. Sistema circulatorio (I00-I99),True,I31,I31
+S27,137,136,173,XIX. Lesiones y otras consecuencias (S00-T88),True,S27,S27
+Z20,135,126,174,XXI. Factores de contacto sanitario (Z00-Z99),True,Z20,Z20
+L97,134,119,175,XII. Piel y tejido subcutáneo (L00-L99),True,L97,L97
+D57,133,33,176,III. Sangre e inmunidad (D50-D89),True,D57,D57
+H66,133,130,177,VIII. Oído y mastoides (H60-H95),True,H66,H66
+R25,131,129,178,XVIII. Síntomas y hallazgos (R00-R99),True,R25,R25
+S30,130,129,179,XIX. Lesiones y otras consecuencias (S00-T88),True,S30,S30
+F22,128,118,180,V. Trastornos mentales (F01-F99),True,F22,F22
+I24,127,125,181,IX. Sistema circulatorio (I00-I99),True,I24,I24
+K50,126,102,182,XI. Sistema digestivo (K00-K95),True,K50,K50
+R68,126,123,183,XVIII. Síntomas y hallazgos (R00-R99),True,R68,R68
+S29,126,125,184,XIX. Lesiones y otras consecuencias (S00-T88),True,S29,S29
+O03,123,118,185,"XV. Embarazo, parto y puerperio (O00-O9A)",True,O03,O03
+L08,120,120,186,XII. Piel y tejido subcutáneo (L00-L99),True,L08,L08
+Z77,120,119,187,XXI. Factores de contacto sanitario (Z00-Z99),True,Z77,Z77
+I77,119,112,188,IX. Sistema circulatorio (I00-I99),True,I77,I77
+S49,116,115,189,XIX. Lesiones y otras consecuencias (S00-T88),True,S49,S49
+J10,111,110,190,X. Sistema respiratorio (J00-J99),True,J10,J10
+K40,111,102,191,XI. Sistema digestivo (K00-K95),True,K40,K40
+I42,108,105,192,IX. Sistema circulatorio (I00-I99),True,I42,I42
+J36,108,105,193,X. Sistema respiratorio (J00-J99),True,J36,J36
+G51,106,103,194,VI. Sistema nervioso (G00-G99),True,G51,G51
+K29,106,105,195,XI. Sistema digestivo (K00-K95),True,K29,K29
+K91,105,102,196,XI. Sistema digestivo (K00-K95),True,K91,K91
+S68,102,101,197,XIX. Lesiones y otras consecuencias (S00-T88),True,S68,S68
+I44,101,101,198,IX. Sistema circulatorio (I00-I99),True,I44,I44
+J20,101,100,199,X. Sistema respiratorio (J00-J99),True,J20,J20
+R29,99,95,200,XVIII. Síntomas y hallazgos (R00-R99),True,R29,R29
+J93,98,84,201,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+N23,97,95,202,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+S36,97,96,203,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+I16,96,90,204,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K12,94,88,205,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L27,92,90,206,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+D69,91,83,207,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+S86,91,91,208,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+O90,90,87,209,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R94,90,90,210,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T42,90,89,211,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+F07,89,84,212,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+F11,89,89,213,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+H92,89,85,214,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+H00,88,86,215,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+M48,88,86,216,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+J81,86,84,217,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+N99,86,76,218,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+J95,84,65,219,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+M51,84,84,220,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+R79,84,73,221,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+G44,83,81,222,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+K51,83,77,223,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+N76,83,79,224,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+K11,81,75,225,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L29,81,78,226,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+N30,80,78,227,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+L05,79,66,228,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+N48,79,72,229,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O99,79,71,230,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+J40,78,75,231,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+R14,78,76,232,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+D72,77,77,233,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+Z76,77,69,234,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+K63,76,74,235,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L25,76,72,236,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+F43,74,74,237,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+M97,74,73,238,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+I73,73,72,239,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+N61,73,65,240,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+H11,72,71,241,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+M70,72,71,242,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N64,72,70,243,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O46,72,72,244,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+T43,72,69,245,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+O00,71,66,246,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+S13,71,71,247,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B37,70,66,248,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+S76,70,70,249,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+E83,69,63,250,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+J03,69,67,251,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+T23,69,67,252,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+F30,68,66,253,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+H61,68,67,254,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+J32,68,68,255,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+K31,68,53,256,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+F25,66,56,257,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+R74,66,66,258,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+M86,65,64,259,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+A08,64,64,260,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+J69,64,59,261,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+T39,64,62,262,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+F50,62,44,263,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+I74,62,61,264,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K42,62,61,265,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+G97,61,59,266,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+L73,61,52,267,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M84,61,59,268,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N28,61,61,269,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+J98,60,60,270,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+M71,60,58,271,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+T15,60,60,272,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+Z03,60,60,273,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+A04,59,58,274,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+C79,59,58,275,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+M72,59,58,276,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+K75,58,52,277,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L23,58,56,278,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+L30,58,57,279,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+L98,58,56,280,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M00,58,53,281,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+T87,57,48,282,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+G95,56,56,283,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+M46,55,47,284,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+T50,55,55,285,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+D62,54,54,286,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+I81,54,51,287,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K21,54,52,288,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+D61,53,49,289,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+J01,53,53,290,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+S66,53,53,291,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+E13,52,52,292,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+S71,52,51,293,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+I80,51,51,294,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+N73,51,50,295,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N89,51,49,296,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+R27,51,51,297,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+I72,50,47,298,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K43,50,50,299,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R23,50,50,300,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+R59,50,50,301,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S67,49,49,302,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+N41,48,46,303,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N49,48,48,304,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+M43,47,46,305,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+R65,47,47,306,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+Z23,47,38,307,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+B35,46,46,308,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+K37,46,45,309,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R35,46,46,310,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S31,45,45,311,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+F12,43,42,312,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+J39,43,42,313,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+Z46,43,43,314,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+H43,42,42,315,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+M50,42,42,316,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+T63,42,41,317,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+K22,41,41,318,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+K55,41,41,319,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R63,41,41,320,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+Z45,41,38,321,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+B17,40,39,322,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+F14,40,37,323,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+I67,40,40,324,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+O23,40,39,325,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+S53,39,39,326,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+Z47,39,39,327,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+D25,38,38,328,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+N92,38,38,329,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+T80,38,37,330,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B00,37,36,331,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+G35,37,34,332,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+M65,37,36,333,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+S59,37,37,334,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+H05,36,34,335,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+I12,36,34,336,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+M75,36,33,337,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+S41,36,35,338,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T22,36,33,339,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+J34,35,28,340,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+K13,35,35,341,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+K66,35,35,342,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R91,35,35,343,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T79,35,35,344,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+H02,34,34,345,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+J04,34,21,346,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+L89,34,31,347,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+F03,33,31,348,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+K60,33,32,349,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R93,33,33,350,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+I65,32,32,351,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+F15,31,28,352,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+I87,31,30,353,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+I96,31,31,354,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+N94,31,29,355,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+T16,31,30,356,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B86,30,26,357,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+M96,30,30,358,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+T14,30,30,359,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+D50,29,27,360,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+D73,29,28,361,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+G47,29,29,362,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H16,29,29,363,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+K74,29,28,364,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+M24,29,26,365,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N18,29,29,366,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N75,29,27,367,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+S37,29,29,368,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T38,29,29,369,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B27,28,26,370,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+E16,28,25,371,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+R57,28,28,372,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+H93,27,27,373,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+I99,27,27,374,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+N63,27,27,375,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O02,27,27,376,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+S11,27,26,377,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+S14,27,27,378,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+A09,26,26,379,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+G06,26,26,380,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+G56,26,25,381,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+I49,26,26,382,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+S21,26,25,383,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T46,26,25,384,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T76,26,26,385,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+G25,25,25,386,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+K02,25,24,387,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+K76,25,25,388,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+M17,25,25,389,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M77,25,25,390,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N34,25,24,391,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+G20,24,22,392,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H54,24,24,393,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+M13,24,24,394,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M26,24,24,395,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M53,24,24,396,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+R52,24,24,397,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S19,24,24,398,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T17,24,24,399,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+G70,23,15,400,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+O86,23,23,401,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R58,23,23,402,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T59,23,23,403,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+F33,22,22,404,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+M76,22,22,405,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+O04,22,21,406,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+C95,21,21,407,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+H33,21,21,408,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+J38,21,20,409,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+K20,21,21,410,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L72,21,21,411,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M06,21,18,412,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+O14,21,21,413,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R40,21,20,414,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S79,21,21,415,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+C92,20,20,416,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+F13,20,19,417,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+G24,20,17,418,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+G62,20,20,419,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H49,20,20,420,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+N70,20,18,421,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+S33,20,20,422,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T25,20,19,423,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T45,20,20,424,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T54,20,20,425,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+C34,19,19,426,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+L01,19,19,427,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M27,19,19,428,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+S73,19,19,429,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T88,19,19,430,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+A60,18,18,431,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+E05,18,18,432,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+F44,18,18,433,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+G03,18,16,434,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H01,18,17,435,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+I70,18,18,436,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+I97,18,18,437,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K06,18,17,438,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+K14,18,18,439,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+R36,18,18,440,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+R39,18,18,441,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T21,18,18,442,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T65,18,16,443,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+Z43,18,17,444,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+A87,17,16,445,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+G50,17,14,446,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+G91,17,16,447,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H20,17,17,448,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+H34,17,17,449,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+L60,17,17,450,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+O98,17,16,451,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R16,17,17,452,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S10,17,17,453,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T24,17,17,454,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B30,16,16,455,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+F23,16,15,456,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+G83,16,16,457,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+I83,16,16,458,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+J94,16,15,459,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+M19,16,15,460,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M21,16,16,461,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M94,16,16,462,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N32,16,16,463,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N40,16,16,464,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N47,16,16,465,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O36,16,16,466,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R61,16,16,467,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T44,16,16,468,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T68,16,16,469,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+I35,15,14,470,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+I51,15,15,471,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+T75,15,15,472,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+E80,14,14,473,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+F39,14,14,474,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+H40,14,14,475,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+I89,14,12,476,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K05,14,14,477,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+S56,14,14,478,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T19,14,14,479,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+Z09,14,14,480,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+A69,13,13,481,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+N80,13,13,482,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O42,13,13,483,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R73,13,13,484,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+G30,12,10,485,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H15,12,12,486,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+I25,12,12,487,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K44,12,12,488,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L53,12,12,489,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M11,12,12,490,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M60,12,12,491,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+O72,12,12,492,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R32,12,12,493,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+T33,12,11,494,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+C78,11,11,495,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+C91,11,11,496,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+G61,11,10,497,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+G96,11,11,498,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H18,11,11,499,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+J30,11,11,500,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+J85,11,10,501,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+J86,11,11,502,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+M32,11,10,503,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N19,11,11,504,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O34,11,11,505,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+O9A,11,11,506,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+S03,11,10,507,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+S65,11,11,508,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T20,11,11,509,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+Z32,11,10,510,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+E03,10,10,511,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+E04,10,10,512,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+G54,10,10,513,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+G57,10,10,514,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H46,10,9,515,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+H47,10,10,516,VII. Ojo y anexos (H00-H59),False,OTHER,OTHER@VII. Ojo y anexos (H00-H59)
+I38,10,10,517,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+I88,10,10,518,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+J84,10,9,519,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+K68,10,10,520,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L20,10,10,521,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+L40,10,9,522,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M66,10,10,523,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+M89,10,10,524,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N21,10,9,525,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N44,10,10,526,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+Z02,10,10,527,XXI. Factores de contacto sanitario (Z00-Z99),False,OTHER,OTHER@XXI. Factores de contacto sanitario (Z00-Z99)
+B08,9,8,528,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+B60,9,9,529,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+E07,9,9,530,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+F16,9,9,531,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+I30,9,9,532,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+I86,9,9,533,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+K58,9,9,534,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+M20,9,9,535,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N43,9,9,536,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+N95,9,9,537,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O22,9,8,538,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+R76,9,9,539,XVIII. Síntomas y hallazgos (R00-R99),False,OTHER,OTHER@XVIII. Síntomas y hallazgos (R00-R99)
+S64,9,9,540,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+S97,9,9,541,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+B07,8,8,542,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+C85,8,8,543,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+D84,8,7,544,III. Sangre e inmunidad (D50-D89),False,OTHER,OTHER@III. Sangre e inmunidad (D50-D89)
+E27,8,8,545,IV. Endocrinas y metabólicas (E00-E89),False,OTHER,OTHER@IV. Endocrinas y metabólicas (E00-E89)
+F60,8,8,546,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+F91,8,8,547,V. Trastornos mentales (F01-F99),False,OTHER,OTHER@V. Trastornos mentales (F01-F99)
+H65,8,8,548,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+K26,8,8,549,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+L84,8,8,550,XII. Piel y tejido subcutáneo (L00-L99),False,OTHER,OTHER@XII. Piel y tejido subcutáneo (L00-L99)
+M67,8,8,551,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+O24,8,8,552,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+S96,8,8,553,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+T48,8,8,554,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+A64,7,7,555,I. Infecciosas y parasitarias (A00-B99),False,OTHER,OTHER@I. Infecciosas y parasitarias (A00-B99)
+C50,7,7,556,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+D47,7,7,557,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+D49,7,7,558,II. Neoplasias (C00-D49),False,OTHER,OTHER@II. Neoplasias (C00-D49)
+G08,7,7,559,VI. Sistema nervioso (G00-G99),False,OTHER,OTHER@VI. Sistema nervioso (G00-G99)
+H72,7,7,560,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+H91,7,7,561,VIII. Oído y mastoides (H60-H95),False,OTHER,OTHER@VIII. Oído y mastoides (H60-H95)
+J05,7,7,562,X. Sistema respiratorio (J00-J99),False,OTHER,OTHER@X. Sistema respiratorio (J00-J99)
+M31,7,7,563,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N72,7,7,564,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+I27,6,6,565,IX. Sistema circulatorio (I00-I99),False,OTHER,OTHER@IX. Sistema circulatorio (I00-I99)
+M16,6,6,566,XIII. Musculoesquelético (M00-M99),False,OTHER,OTHER@XIII. Musculoesquelético (M00-M99)
+N98,6,6,567,XIV. Sistema genitourinario (N00-N99),False,OTHER,OTHER@XIV. Sistema genitourinario (N00-N99)
+O91,6,6,568,"XV. Embarazo, parto y puerperio (O00-O9A)",False,OTHER,"OTHER@XV. Embarazo, parto y puerperio (O00-O9A)"
+T36,6,6,569,XIX. Lesiones y otras consecuencias (S00-T88),False,OTHER,OTHER@XIX. Lesiones y otras consecuencias (S00-T88)
+K25,5,5,570,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)
+K82,5,5,571,XI. Sistema digestivo (K00-K95),False,OTHER,OTHER@XI. Sistema digestivo (K00-K95)

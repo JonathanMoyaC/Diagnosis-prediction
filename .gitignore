@@ -1,0 +1,19 @@
+# Archivos MIMIC y cohortes intermedias
+*.csv.gz
+data/raw/
+data/processed/
+mimic_preprocessed.zip
+text_features_fold*.zip
+
+# Predicciones, embeddings y modelos entrenados
+*.npz
+*.pt
+*.pkl
+*.joblib
+*_predictions*.zip
+*_results*.zip
+
+# Archivos temporales de ejecución
+__pycache__/
+.ipynb_checkpoints/
+*.log
